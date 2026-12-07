@@ -3,4 +3,4 @@ include:
   - board: nice_nano_v2
     shield: Sofle_L nice_oled
     artifact-name: Sofle_L-host-ble-diagnostics
-    cmake-args: '-DCONFIG_ZMK_STUDIO=y -DSNIPPET="studio-rpc-usb-uart;zmk-usb-logging" -DCONFIG_ZMK_LOG_LEVEL=4'
+    cmake-args: '-DCONFIG_ZMK_STUDIO=y -DSNIPPET="studio-rpc-usb-uart;zmk-usb-logging"'
